@@ -9,6 +9,6 @@ Built an end-to-end machine learning pipeline on 2016–2018 historical flight r
   - **Data Cleaning & Feature Engineering:** Collaborated in building the preprocessing pipeline (`01_data_cleaning.ipynb`) and engineered temporal spacing (`Interval`), route, and schedule features.
   - **EDA & Visual Storytelling:** Investigated right-skewed delay patterns and airport congestion bottlenecks (`02_EDA.ipynb`, `assets/`).
   - **Model Experimentation:** Trained, tuned, and benchmarked Ridge, Spline, and HGBRT models (`03_model_development.ipynb`).
-  - **Model Deployment:** Preprocessing of test data using the same cleaning and feature-engineering logic as 01_data_cleaning.ipynb, then applies the best model to predict the delays in the test dataset.
+  - **Model Deployment:** Preprocessing of test data using the same cleaning and feature-engineering logic as 01_data_cleaning.ipynb and use the best model to predict the delays in the test dataset.
 - **Tech Stack:** `Python` • `Pandas` • `Scikit-Learn` • `Matplotlib / Seaborn` • `uv`
-- **Direct Links:** [ETL & Features](https://github.com/blob/main/01_data_cleaning.ipynb) | [EDA & Charts](https://github.com/blob/main/02_EDA.ipynb) | [Model Training](https://github.com/blob/main/03_model_development.ipynb)
+- **Direct Links:** [ETL & Features](https://github.com/moagomezco/ds-ml-project-flight_delay_prediction/tree/main/01_data_cleaning.ipynb) | [EDA & Charts](https://github.com/moagomezco/ds-ml-project-flight_delay_prediction/tree/main/02_EDA.ipynb) | [Model Training](https://github.com/moagomezco/ds-ml-project-flight_delay_prediction/tree/main/03_model_development.ipynb) | [Model Testing](https://github.com/moagomezco/ds-ml-project-flight_delay_prediction/blob/main/04_prediction_test.ipynb)
