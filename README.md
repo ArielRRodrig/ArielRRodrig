@@ -1,6 +1,17 @@
 ## 🚀 Featured Data Science Work
 
-### 
+
+### 🏡 [Waterfront on a Budget: King County Housing EDA](https://github.com/ArielRRodrig/ds-eda-kingcounty) *(solo project)*
+
+Exploratory analysis of about 21,600 home sales in the Seattle area to find waterfront homes for a buyer who wants a place that is affordable, isolated and still central. I engineered a centrality feature from **drive distances along the OpenStreetMap road network**, because lakes and inlets make straight-line distances misleading. The three best offers cost **\$380k–\$960k**, far below the waterfront median of \$1.51M.
+
+- **My Contributions:**
+  * **Data extraction:** Joined two PostgreSQL tables with SQL and loaded the result into pandas.
+  * **Feature engineering:** Calculated shortest drive distances to downtown Seattle and Bellevue with `OSMnx` and `NetworkX`.
+  * **Analysis:** Compared waterfront and inland prices, mapped prices geographically, and used PCA and correlations to identify trade-offs between price, isolation and centrality.
+  * **Recommendations:** Turned the client's wishes into explicit filters and delivered a ranked shortlist with stated limitations.
+- **Tech Stack:** `Python` • `SQL` • `pandas` • `GeoPandas` • `OSMnx` • `NetworkX` • `scikit-learn` • `seaborn` • `uv`
+- **Direct Links:** [Repository](https://github.com/ArielRRodrig/ds-eda-kingcounty) | [Notebook](https://github.com/ArielRRodrig/ds-eda-kingcounty/blob/main/eda_project_RODRIGUEZ_OK.ipynb)
 
 ### ✈️ [TunisAir Flight Delay Prediction](https://github.com/moagomezco/ds-ml-project-flight_delay_prediction) *(3-Person Team Project)*
 Built an end-to-end machine learning pipeline on 2016–2018 historical flight records to forecast departure delays that might cause high-risk operational bottlenecks, achieving **71.50 min RMSE** (**3.82 SD**) with a tuned Histogram Gradient Boosting Regressor.
